@@ -4,7 +4,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.bmconsultingni.purisima.purisima",
-      "sha256_cert_fingerprints": ["REEMPLAZAR_CON_SHA256_DE_LA_CLAVE_DE_FIRMA"]
+      "sha256_cert_fingerprints": ["60:EC:95:FD:21:8A:B4:70:E2:8D:80:6B:4B:31:79:FA:B8:27:D1:FF:84:DF:9B:5C:1A:42:A4:3E:F5:99:8C:E0"]
     }
   }
 ]
